@@ -1,1 +1,4 @@
-Welcome to the Yamixed wiki!
+##Yamixed 是一个链接管理、分享平台。
+
+1. 链接分享: 用户可以发布链接到Yamixed.com，并分享到微信、朋友圈等社交平台。
+2. 在线书签: 用户可以方便地在线管理自己的收藏夹。
